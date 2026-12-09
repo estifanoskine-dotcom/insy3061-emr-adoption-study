@@ -33,7 +33,7 @@ Once research protocols and data collection methods are approved by the relevant
 
 To draw inferences from the data collected through qualitative means, data will be first classified to help distinguish trends that point towards barriers of EMR systems in the presence of organizational, technological, and individual challenges.
 
-3 Ethics
+3 Ethical consideration 
 
 During the study, privacy and confidentiality will be prioritized. In addition, consent from all the study participants will be sought and it will be made known that the participants have the right to withdraw from the study at any point. Furthermore, in order to comply with the research policies and procedures, all research activities and findings will remain fully confidential and private.
 
