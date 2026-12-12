@@ -1,36 +1,20 @@
-# Analysis folder — EMR adoption research
+# Data Analysis & Reproducibility Guide
 
-This folder contains a reproducible starting point for analyzing the anonymized survey dataset. It does not contain actual study findings because no real participant data has been supplied yet.
+## Analytical Approach
+- **Method:** Quantitative descriptive statistical analysis (frequencies, percentages, means, and standard deviations) to rank key barriers hindering the transition from paper-based to electronic health records.
+- **Software:** Python 3.10+ with `pandas` (or Microsoft Excel for tabular verification).
 
-## Files
-- `analysis_plan.md` — research-question mapping and analysis approach.
-- `analyze_emr_data.py` — Python script for descriptive summaries and simple exploratory analysis.
-- `results/` — generated outputs are written here when the script is run.
-- `findings_template.md` — template for reporting real results.
-
-## Requirements
-Python 3.9 or later, pandas, and matplotlib.
-
-Install packages:
-```bash
-python -m pip install pandas matplotlib
-```
-
-Run from the project root:
-```bash
-python analysis/analyze_emr_data.py
-```
-
-Or run while inside this folder:
-```bash
-python analyze_emr_data.py
-```
-
-The script expects `data/emr_survey_template.csv` (or a completed file at that path). It will warn if the file contains only headers. Do not report empty-template outputs as findings.
-
-## Interpretation cautions
-- Descriptive statistics summarize only the respondents who actually participated.
-- A convenience or purposive sample from accessible sites does not represent every hospital in Ethiopia.
-- Likert item averages should be interpreted cautiously; show response distributions where possible.
-- Perceived benefits are not measured clinical outcomes.
-- Cross-sectional self-report data cannot establish causation.
+## Steps to Reproduce
+1. Navigate to the `analysis/` directory:
+   ```bash
+   cd analysis
+   ```
+2. Install required library (if not already installed):
+   ```bash
+   pip install pandas
+   ```
+3. Run the analysis script:
+   ```bash
+   python analyze_survey.py
+   ```
+4. The script outputs ranked descriptive statistics to the console and generates `summary_results.csv`.
