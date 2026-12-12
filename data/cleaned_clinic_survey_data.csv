@@ -1,0 +1,16 @@
+respondent_id,role,years_experience,q1_lack_awareness,q2_lack_technology,q3_lack_trained_staff,q4_lack_internet,q5_lack_security,q6_budget_constraints
+R001,Nurse,2,4,5,5,5,4,4
+R002,Physician,3,4,4,5,4,5,4
+R003,Record Clerk,1,5,5,5,5,4,5
+R004,Nurse,2,4,5,4,5,4,4
+R005,Admin,3,3,4,4,4,5,5
+R006,Nurse,1,5,5,5,5,3,4
+R007,Record Clerk,2,4,5,5,4,4,5
+R008,Physician,2,4,4,4,5,5,4
+R009,Nurse,3,3,5,5,5,4,4
+R010,Record Clerk,1,5,5,5,4,4,5
+R011,Nurse,2,4,4,5,5,4,4
+R012,Admin,2,3,4,4,4,5,5
+R013,Physician,3,4,5,4,5,5,4
+R014,Nurse,1,5,5,5,5,3,4
+R015,Record Clerk,2,4,5,5,5,4,5

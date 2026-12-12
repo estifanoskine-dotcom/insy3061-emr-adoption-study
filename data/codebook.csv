@@ -1,0 +1,10 @@
+Variable,Question_Item,Scale_Type,Coding_Scheme
+respondent_id,Unique anonymized participant ID,Nominal,R001 to R015
+role,Staff role at the clinic,Nominal,Nurse / Physician / Record Clerk / Admin
+years_experience,Years working at the clinic,Ordinal,1=<2 yrs; 2=2-5 yrs; 3=>5 yrs
+q1_lack_awareness,Staff lack awareness of electronic health record systems,Likert (1-5),1=Strongly Disagree to 5=Strongly Agree
+q2_lack_technology,The clinic lacks necessary computer hardware and software,Likert (1-5),1=Strongly Disagree to 5=Strongly Agree
+q3_lack_trained_staff,There is a shortage of staff trained in health IT systems,Likert (1-5),1=Strongly Disagree to 5=Strongly Agree
+q4_lack_internet,Unreliable or absent internet connectivity hinders digital adoption,Likert (1-5),1=Strongly Disagree to 5=Strongly Agree
+q5_lack_security,Concerns over data privacy and system security prevent adoption,Likert (1-5),1=Strongly Disagree to 5=Strongly Agree
+q6_budget_constraints,Insufficient budget is allocated for digital record infrastructure,Likert (1-5),1=Strongly Disagree to 5=Strongly Agree
