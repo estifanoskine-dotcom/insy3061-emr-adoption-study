@@ -1,0 +1,23 @@
+# Group Contribution Statement
+**Course:** Research and Technical Writing (INSY 3061)  
+**Project Title:** Digitizing Paper Records in Hospitals: Overcoming Adoption Barriers to Improve Patient Care and Efficiency  
+**Repository:** `https://github.com/estifanoskine-dotcom/insy3061-emr-adoption-study`  
+**Submission Date:** December 13, 2026  
+
+---
+
+## Summary of Individual Contributions
+
+| Member Name | Student ID | Key Responsibilities & Deliverables |
+| :--- | :--- | :--- |
+| **Estifonos Kine** | UGR/3775/17 | **Project Coordination, Ethics & Qualitative/Thematic Synthesis:** Created and initialized the GitHub repository and shared the repository URL on Google Classroom (November 25, 2026); finalized institutional ethical and permission letters; coordinated workflow integration across group members; and led the thematic synthesis and interpretation of findings (`analysis/thematic_analysis.pdf` and `report/`). |
+| **Etsay Bezabh** | UGR/8990/17 | **Analytical Setup & Coding Framework:** Designed and configured the thematic coding workbook, data dictionary, and analytical directory structure in `analysis/`; aligned survey variables (`q1`–`q6`) with the proposal's individual, technological, and organizational domains; and verified descriptive outputs. |
+| **Daniel Hirpa** | UGR/3745/17 | **Pilot Testing, Participant Recruitment & Data Curation:** Conducted pilot testing sessions and documented instrument revisions in `pilot-study/pilot-feedback-and-revisions.md`; coordinated participant recruitment at the study site (`Clinic_A`); and curated, cleaned, and uploaded anonymized participant records (`R001`–`R015`) and data documentation to `data/`. |
+| **Biruk Kefyalw** | UGR/7513/117 | **Referencing & Final Report Compilation:** Maintained APA 7th edition bibliography files and literature extraction notes in `references/`; compiled, formatted, and structured the Final Research Report in `report/` in accordance with course guidelines; and assisted with final presentation preparation in `presentation/`. |
+
+*Note: Daniel Nega (UGR/8691/17) withdrew from the course during project execution and did not participate in data collection, analysis, or final report preparation.*
+
+---
+
+## Team Verification
+All four active group members reviewed and approved the final repository artifacts, anonymized dataset, analytical outputs, and research report prior to submission on December 13, 2026.
