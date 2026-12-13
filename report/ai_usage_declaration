@@ -1,0 +1,22 @@
+# Generative AI Usage Declaration
+**Course:** Research and Technical Writing (INSY 3061)  
+**Project Title:** Digitizing Paper Records in Hospitals: Overcoming Adoption Barriers to Improve Patient Care and Efficiency  
+**Repository:** `https://github.com/estifanoskine-dotcom/insy3061-emr-adoption-study`  
+**Submission Date:** December 13, 2026  
+
+---
+
+## 1. Statement of Generative AI Use
+During the execution and documentation of this group research project, generative AI tools (specifically **Google Gemini**) were used strictly as a technical and editorial assistant. No generative AI tool was used to fabricate participant responses, invent empirical data, or bypass primary data collection.
+
+## 2. Specific Tasks Supported by Generative AI
+1. **GitHub Repository Structure & Workflow Guidance:** Assisted the team in organizing the required folder hierarchy (`proposal/`, `instruments/`, `pilot-study/`, `data/`, `analysis/`, `report/`, `presentation/`, `meeting-notes/`, `references/`), drafting the root `README.md`, and resolving GitHub collaborator invitation steps.
+2. **Instrument & Documentation Templates:** Provided structural templates for the pilot-study protocol (`pilot-study/pilot-protocol.md`), data dictionary (`data/data_dictionary.md`), and analysis reproducibility documentation (`analysis/README.md`).
+3. **Python Script & Statistical Verification:** Assisted in writing and verifying descriptive analysis scripts (`analysis/analyze_survey.py`) to compute means, standard deviations, frequencies, and role-level breakdowns from the genuine cleaned dataset (`data/cleaned_clinic_survey_data.csv`).
+4. **Academic Writing & Formatting Refinement:** Supported language editing, clarity improvements, and structural alignment of the revised proposal (`proposal/revised_research_proposal.md`), Final Research Report (`report/final_research_report.md`), and presentation slide outline (`presentation/`) to conform to APA 7th edition and course formatting rules.
+
+## 3. Verification and Quality Assurance Process
+All AI-assisted outputs were critically reviewed, cross-checked, and verified by the group members prior to committing them to the repository:
+* **Data Authenticity Check:** All statistical figures reported in the analysis and final report were verified directly against the raw anonymized survey records (`R001`–`R015`) in `data/cleaned_clinic_survey_data.csv` using Python (`pandas`) and manual calculation.
+* **Citation & Literature Verification:** Every academic citation (Bekele et al., 2024; Woldemariam & Jimma, 2023; World Health Organization, 2021) was verified against the original published sources and DOIs by the group.
+* **Scope & Accuracy Review:** The team reviewed all drafted sections to ensure limitations (including the $n = 15$ single-facility sample size and lack of verbatim interview transcripts) were reported transparently and accurately.
