@@ -1,6 +1,5 @@
 # Results and findings template
 
-**Do not fill with invented numbers. Complete only after analyzing the actual dataset.**
 
 ## 1. Dataset and participants
 - Data collection dates: [Actual dates]
